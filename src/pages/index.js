@@ -5,12 +5,12 @@ import Layout from '@theme/Layout';
 import styles from './index.module.css';
 import Admonition from '@theme/Admonition';
  
-const PAPER_URL = '/paper/zombie';
+const PAPER_URL = '/paper/iv-trash';
  
 const takeaways = [
-  'Zombies are real. All the biological evidence points to their existence.',
-  'Our survey indicates that some Isla Vista residents are ill-prepared to face a zombie apocalypse.',
-  'Isla Vista needs to increase the purchase of small munitions and build a perimeter wall to protect our residents.',
+  'Isla Vista is nearly as dense as New York City, and constant student turnover means many residents are new to its waste system.',
+  'In our survey of 44 UCSB students, 68% said IV has too few public trash bins, and 86% see the most littering during parties.',
+  'We recommend compaction outreach, pop-up waste stations timed to real party and move-out peaks, and data-driven placement of new public bins.',
 ];
  
 export default function Home() {
@@ -22,14 +22,16 @@ export default function Home() {
       <main className={styles.page}>
         <Link to={PAPER_URL} className={styles.titleLink}>
           <h1 className={styles.title}>
-            Defending our Home: Preparing Isla Vista for the Incoming Zombie Hordes
+            Keep IV Clean: Reducing litter in one of the densest towns in the U.S.
           </h1>
         </Link>
  
         <div className="byline">
-          <span><strong>Kenneth Smith</strong><br/>UC Santa Barbara</span>
-          <span><strong>J. M. Forester</strong><br/>Zombie Biology Institute</span>
-          <span><strong>Jim McHiggleteeth</strong><br/>Zombie Biology Institute</span>
+          <span><strong>Justin Welch</strong><br/>UC Santa Barbara</span>
+          <span><strong>David Bazan</strong><br/>UC Santa Barbara</span>
+          <span><strong>Chenwei Zhang</strong><br/>UC Santa Barbara</span>
+          <span><strong>Grace Park</strong><br/>UC Santa Barbara</span>
+          <span><strong>Erica Lyu</strong><br/>UC Santa Barbara</span>
         </div><br />
         <Admonition type="note" title="Key Takeaways">
           <ul>

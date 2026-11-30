@@ -101,6 +101,37 @@
   max-width: 100%;
 }
 
+/* Figures: centers each chart, caps its width so labels stay readable, and styles the caption.
+   Pie charts are nearly square, so the --pie modifier keeps them from getting too tall. */
+
+.paper-figure {
+  margin: 2rem auto;
+}
+
+.paper-figure img {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.paper-figure--pie img {
+  max-width: 460px;
+}
+
+.paper-figure p {
+  margin-bottom: 0.5rem;
+}
+
+.paper-figure figcaption {
+  max-width: 640px;
+  margin: 0 auto;
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--paper-muted);
+}
+
 /* Draws a rule and adds space above each new section heading */
 
 .markdown h2 {
