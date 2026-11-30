@@ -1,5 +1,8 @@
 This template turns your white paper into a live website. You write in Markdown, and every time you commit a change, GitHub rebuilds and republishes your site automatically.
- 
+
+## Link to live website
+https://justinwelch7.github.io/iv-trash-white-paper/
+
 ## Setting up your copy
  
 Do these steps once, at the start of the project.
