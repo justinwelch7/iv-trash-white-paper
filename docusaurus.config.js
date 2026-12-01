@@ -3,7 +3,7 @@
 const config = {
   title: '107T Research Series',
   tagline: 'Papers on issues of interest to Isla Vista residents',
-  favicon: 'img/logo.svg',
+  favicon: 'img/trash.svg',
 
   future: {},
 
@@ -41,7 +41,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/logo.svg',
+      image: 'img/trash.svg',
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
@@ -50,7 +50,7 @@ const config = {
         title: '107T White Paper Series',
         logo: {
           alt: 'Series mark',
-          src: 'img/logo.svg',
+          src: 'img/trash.svg',
         },
         items: [
           {

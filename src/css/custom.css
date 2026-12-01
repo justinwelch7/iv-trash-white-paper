@@ -18,6 +18,9 @@
   --paper-rule: #e3e3e3;
   --paper-inset: #f5f6f7;
   --paper-accent: var(--ifm-color-primary);
+
+  --dark-green: #3f7246;
+  --light-green: #e2f5e5;
  
   --ifm-color-primary: #2563eb;
   --ifm-color-primary-dark: #1554e0;
@@ -33,8 +36,13 @@
  
   --ifm-font-color-base: var(--paper-ink);
   --ifm-background-color: #ffffff;
-  --ifm-navbar-background-color: #ffffff;
+  --ifm-navbar-background-color: var(--dark-green);
+  --ifm-navbar-link-color: #ebebeb;
+  --ifm-navbar-link-hover-color: #a0abe7;
+  --ifm-navbar-link-active-color: #ffffff;
   --ifm-footer-background-color: #1c1e21;
+
+  
  
 /** 
   * Here is where you find the font sizes. The base font is set to 17 pixels, and the rest are defined in relation to it. 
@@ -135,9 +143,10 @@
 /* Draws a rule and adds space above each new section heading */
 
 .markdown h2 {
+  --ifm-h2-font-size: 2rem;
   margin-top: 2.75rem;
   padding-top: 0.25rem;
-  border-top: 1px solid var(--paper-rule);
+  border-bottom: 4px solid #3f7246;
 }
 
 /* Establishes the formatting for the footnotes. */
@@ -201,7 +210,26 @@
   a {
     color: inherit;
   }
+}
 
-  };
+/* Adds the ability to format subsections in the sidebar */
+.sidebar-contents-sub .menu__link {
+  padding-left: 1.75rem;
+  font-size: 0.9em;
+}
+
+/* Make section headers pop more */
+.section-header {
+  background: var(--light-green);
+  color: var(--paper-ink);
+}
+
+.bullet-list {
+  background: var(--paper-rule);
+  border-left: 6px solid var(--dark-green);
+  color: var(--paper-ink);
+  padding: 1rem 1.25rem;
+  font-family: var(--paper-sans);
+}
   
 
