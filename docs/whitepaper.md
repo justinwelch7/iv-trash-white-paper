@@ -8,8 +8,12 @@ description: "A white paper analyzing waste management issues in Isla Vista, CA,
 
 # Keep IV Clean: Reducing litter in one of the densest college towns in the U.S.
 
-<figure className="paper-figure">
-![Bar chart of how serious respondents rate the IV trash problem: not a problem 2, slightly 2, moderately 12, very 20, extremely serious 6, no answer 2.](/img/cleanup.jpg)
+<figure className="cover-image">
+
+![Image which depicts a community cleanup in IV](/img/cleanup.jpg)
+
+<figcaption>Image courtesy of the Daily Nexus</figcaption>
+
 </figure>
 
 <div className="byline">
@@ -110,6 +114,8 @@ Most respondents agree that trash in IV is a real community issue: 59% rate the 
 
 68% of respondents say public trash bins in IV are insufficient (Figure 2), and 95% have at least sometimes been holding trash with no space left in a bin (Figure 3). The issue is therefore not only how many bins exist but how quickly they fill up, which supports the capacity and location problems discussed in this paper.
 
+<div className="figure-row">
+
 <figure className="paper-figure paper-figure--pie">
 
 ![Pie chart of how sufficient respondents find public trash bins in IV: somewhat insufficient 22, moderate 10, very insufficient 8, somewhat sufficient 4.](/img/figures/fig2-public-bins.png)
@@ -126,9 +132,13 @@ Most respondents agree that trash in IV is a real community issue: 59% rate the 
 
 </figure>
 
+</div>
+
 ### 3.3 - Litter Peaks at Parties and in Residential Areas {#littering-patterns}
 
 Littering is strongly related to IV's social life. 86% of respondents see the most littering during parties and 77% at night, while fewer than 10% choose after meals, after lectures, or during the day (Figure 4). The situation is also bad where people live: 82% point to areas outside houses and apartments and 73% to streets and sidewalks (Figure 5). Bottles and cans are the most common types of litter, 77% of respondents named it (Figure 6), which matches the pattern of party waste. Together, these results suggest that effective solutions should target residential streets on party nights and include recycling capacity.
+
+<div className="figure-row">
 
 <figure className="paper-figure">
 
@@ -145,6 +155,8 @@ Littering is strongly related to IV's social life. 86% of respondents see the mo
 <figcaption><strong>Figure 5.</strong> Where respondents see the most trash.</figcaption>
 
 </figure>
+
+</div>
 
 <figure className="paper-figure">
 

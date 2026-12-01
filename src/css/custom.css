@@ -61,6 +61,8 @@
  
 /* Docusaurus allows you to automatically switch to dark mode, so all the nerds can read in their preferred color scheme. This sets the colors for all these elements. */
  
+
+/*
 [data-theme='dark'] {
   --paper-ink: #e3e3e3;
   --paper-muted: #a8abb0;
@@ -78,6 +80,7 @@
   --ifm-footer-background-color: #242526;
   --ifm-font-color-base: var(--paper-ink);
 }
+*/
 
 /* Formatting rules for the byline */
 
@@ -224,12 +227,52 @@
   color: var(--paper-ink);
 }
 
-.bullet-list {
-  background: var(--paper-rule);
-  border-left: 6px solid var(--dark-green);
-  color: var(--paper-ink);
-  padding: 1rem 1.25rem;
-  font-family: var(--paper-sans);
-}
-  
+/* Adds better image and chart formatting */
 
+.cover-image {
+  margin: 1.5rem 0 2rem;
+}
+
+.cover-image img {
+  display: block;
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.cover-image p {
+  margin: 0;
+}
+
+.cover-image figcaption {
+  max-width: 640px;
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--paper-muted);
+}
+
+.figure-row {
+  display: flex;
+  flex-wrap: wrap;            
+  gap: 1.5rem;                
+  justify-content: center;
+  align-items: flex-start;
+  margin: 2rem 0;
+}
+
+.figure-row .paper-figure {
+  flex: 1 1 280px;            
+  margin: 0;
+}
+
+.figure-row .paper-figure img {
+  height: 420px;          
+  width: 100%;
+  object-fit: contain; 
+}
+
+.figure-row figcaption {
+  text-align: center;
+}

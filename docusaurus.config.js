@@ -44,7 +44,8 @@ const config = {
       image: 'img/trash.svg',
       colorMode: {
         defaultMode: 'light',
-        respectPrefersColorScheme: true,
+        respectPrefersColorScheme: false,
+        disableSwitch: true,
       },
       navbar: {
         title: '107T White Paper Series',
