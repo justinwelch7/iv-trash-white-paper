@@ -26,7 +26,7 @@ description: "A white paper analyzing waste management issues in Isla Vista, CA,
 
 <div className="section-header">
 
-## 1. Isla Vista: A Community Struggling with Trash {#Isla Vista: A Community Struggling with Trash}
+## 1. Isla Vista: A Community Struggling with Trash {#introduction}
 
 </div>
 
@@ -44,18 +44,18 @@ In addition to a dense population, Isla Vista also has an extremely high residen
 
 <div className="section-header">
 
-## 2. Why Trash Overflows in Isla Vista {#Why Trash Overflows in Isla Vista}
+## 2. Why Trash Overflows in Isla Vista {#problem}
 
 </div>
 
-### 2.1 - Three Problems Behind the Litter {#Three Problems Behind the Litter}
+### 2.1 - Three Problems Behind the Litter {#problem-overview}
 
 Given the challenges brought about by the intrinsic characteristics of Isla Vista as a town, it is imperative that extra care is taken towards the issue of waste management. Since it is not feasible to change Isla Vista's geography or demographics, the goal of this white paper is to identify fixable issues, and to provide achievable solutions. We have identified three specific problems facing Isla Vista, which are as follows:
 
 - Waste management services are overwhelmed by periodic surges in waste production.
 - Waste receptacles are too few in number and missing from key locations.
 
-### 2.2 - When Waste Spikes: Move-Out and Party Weekends {#When Waste Spikes: Move-Out and Party Weekends}
+### 2.2 - When Waste Spikes: Move-Out and Party Weekends {#peak}
 
 Isla Vista's waste system is built on the ordinary week. In normal weeks, residents fill their bins, and MarBorg Industries, IV's waste hauler, takes the trash on a regular schedule, usually twice a week. However, there are several times a year when the amount of trash in IV rises far beyond the capacity of the system, which includes move-out season, large events such as the Halloween party, the Deltopia party, and regular parties every weekend. Those peaks are predictable, whereas the current response is largely reactive: trash will pile up first, and then clean-up comes afterwards, which is very inefficient.
 
@@ -69,7 +69,7 @@ Large party weekends are one of the most damaging events to the trash system: sh
 
 Because the party-related community problem is very serious problem, the community also pushed new restrictions and policies and tried to stop them. During Halloween, a festival noise ordinance runs from October 26 to November 4 and prohibits parties with amplified music and more than 250 attendees [8]. However, these restrictions didn't solve the problem completely. To avoid the restriction, students will celebrate those events a week earlier or even longer. In 2025, the sheriff's office reported that students were having parties a week before Halloween. On the exact Halloween weekend, there is only one arrest and 11 tickets, whereas during the earlier weekends there are 80 tickets and 17 arrests [9]. A local business owner said that some students started celebrations 2 weeks ago [8]. So simply publishing restrictions won't fully solve the problem; instead, change the peak schedule unexpectedly.
 
-### 2.3 - Too Few Bins, in the Wrong Places {#Too Few Bins, in the Wrong Places}
+### 2.3 - Too Few Bins, in the Wrong Places {#receptacles}
 
 If you have ever walked the streets of Del Playa, or walked around Isla Vista, you might have noticed that trash cans have no uniform placement, and public trash cans can be difficult to find the further away you get from central Isla Vista. Trash cans can also often be seen overflowing from public and residential bins. These issues may be attributed to the fact that trash collection in Isla Vista is not a collaborative effort and is managed by countless different individual contracts. UCSB previously only offered one year of guaranteed housing up until Fall 2026, when it expanded the guarantee to two years of university-owned housing for incoming students [10]. Due to this scramble for housing after the first year, and now two years, there is an incredibly dense population of college students in Isla Vista, and the school itself does not have anything to do with trash management or housing for its students. Public trash receptacles are managed by the Isla Vista Community Services District and collected by MarBorg Industries, and residential and commercial bins are individually managed according to Santa Barbara County Waste Collection Ordinances.
 
@@ -92,13 +92,13 @@ The uneven placement of trash cans is created by the flawed system described abo
 
 <div className="section-header">
 
-## 3. The View from Isla Vista Residents {#The View from Isla Vista Residents}
+## 3. The View from Isla Vista Residents {#survey}
 
 </div>
 
 To understand how residents experience the trash problem, we conducted an online survey of UCSB students using Google Forms. A total of 44 students responded. Most were juniors (59%) or seniors (27%), and 77% live in Isla Vista, so the results mainly reflect the daily experience of IV residents. Because the survey was shared through our own contacts, it may over-represent students in our class levels, and it does not include property owners or managers. Questions used multiple-choice and Likert-scale answers. The questions behind Figures 4–6 allowed more than one answer, so their percentages add up to more than 100%.
 
-### 3.1 - Residents See Trash as a Serious Problem {#Residents See Trash as a Serious Problem}
+### 3.1 - Residents See Trash as a Serious Problem {#seriousness}
 
 Most respondents agree that trash in IV is a real community issue: 59% rate the problem as very or extremely serious, and only about 10% say it is slight or not a problem (Figure 1).
 
@@ -110,7 +110,7 @@ Most respondents agree that trash in IV is a real community issue: 59% rate the 
 
 </figure>
 
-### 3.2 - Bins Fill Faster Than They Are Emptied {#Bins Fill Faster Than They Are Emptied}
+### 3.2 - Bins Fill Faster Than They Are Emptied {#bins}
 
 68% of respondents say public trash bins in IV are insufficient (Figure 2), and 95% have at least sometimes been holding trash with no space left in a bin (Figure 3). The issue is therefore not only how many bins exist but how quickly they fill up, which supports the capacity and location problems discussed in this paper.
 
@@ -134,7 +134,7 @@ Most respondents agree that trash in IV is a real community issue: 59% rate the 
 
 </div>
 
-### 3.3 - Litter Peaks at Parties and in Residential Areas {#Litter Peaks at Parties and in Residential Areas}
+### 3.3 - Litter Peaks at Parties and in Residential Areas {#littering-patterns}
 
 Littering is strongly related to IV's social life. 86% of respondents see the most littering during parties and 77% at night, while fewer than 10% choose after meals, after lectures, or during the day (Figure 4). The situation is also bad where people live: 82% point to areas outside houses and apartments and 73% to streets and sidewalks (Figure 5). Bottles and cans are the most common types of litter, 77% of respondents named it (Figure 6), which matches the pattern of party waste. Together, these results suggest that effective solutions should target residential streets on party nights and include recycling capacity.
 
@@ -169,11 +169,11 @@ Littering is strongly related to IV's social life. 86% of respondents see the mo
 <div className="section-header">
 
 
-## 4. Four Steps Towards a Cleaner Isla Vista {#Four Steps Towards a Cleaner Isla Vista}
+## 4. Four Steps Toward a Cleaner Isla Vista {#solutions}
 
 </div>
 
-### 4.1 - Shrinking Trash Before It Hits the Bin {#Shrinking Trash Before It Hits the Bin}
+### 4.1 - Shrinking Trash Before It Hits the Bin {#disposal}
 
 #### Crushing Cans
 
@@ -194,7 +194,7 @@ Here are a few that are listed on the IVCSD website [15]:
 - Litter outside of trash bins should be cleaned, even if not directly your fault.
 - Secure trash bags and tie them.
 
-### 4.2 - Teaching Residents to Compact Waste {#Teaching Residents to Compact Waste}
+### 4.2 - Teaching Residents to Compact Waste {#waste-disposal}
 
 There are several ways to improve the issue of people not properly disposing their trash. One of which would be by promoting these methods to the residents of Isla Vista. We can do this by either creating flyers, posting on social media, or even speaking to housing companies. We can promote compaction methods through platforms such as Instagram and TikTok in order to bring awareness and hopefully reduce the amount of overflowing trash. We can also place flyers in areas where there is a lot of foot traffic. Another way we can push out flyers is to possibly promote them right before huge lectures.
 
@@ -202,7 +202,7 @@ Even though people might receive these instructions, there is no guarantee that 
 
 Another particular issue we have here at IV is during move-in week. During this week we see a huge increase in cardboard boxes. A solution for overflowing bins due to cardboard boxes is temporary cardboard-only dumpsters. These dumpsters would be placed in high density areas. This way people's personal bins won't be overfilled with cardboard boxes during the move-in season. The only issue with this would be that it would cost a moderate amount. Not only that but we would also need to find a place to place these dumpsters and properly coordinate it with recycling collectors. Other universities that experience similar issues during move-in week have implemented additional cardboard collection areas to accommodate for the increase of waste. In Northwestern University's 2018 waste management study, they say that "Additional cardboard collection areas are set up and volunteers assist with the collection of boxes for recycling" [16]. Northwestern also increases the frequency of waste collection during move-in weeks to prevent dumpsters from overflowing. We could implement a similar approach in Isla Vista by having IVCSD coordinate with housing companies and student organizations to create temporary cardboard collection areas. We could also have people volunteer to help flattening cardboard boxes in order to maximize the available space in these dumpsters. Since these dumpsters would only be necessary during periods of increased waste, we could avoid the expense of maintaining them throughout the year.
 
-### 4.3 - Planning Ahead for Peak Periods	 {#Planning Ahead for Peak Periods}
+### 4.3 - Planning Ahead for Peak Periods {#preparing-peak}
 
 In this part, we will focus on a particular characteristic of waste peaks: they are predictable. Based on that, we have three solutions to prevent uncontrolled waste before it happens, which are: pop-up waste stations on party weekends, deploying based on real busy peaks rather than fixed dates, and added capacity before move-out seasons.
 
@@ -214,7 +214,7 @@ Thirdly, we should improve the waste policy during moving. The trash policy was 
 
 Finally, the result can be measured with data local agencies have already collected, such as post-event cleanup weights and MarBorg's move-out totals. Comparing these data would show whether the solution is working.
 
-### 4.4 - One Agency for Every Kind of Trash {#One Agency for Every Kind of Trash}
+### 4.4 - One Agency for Every Kind of Trash {#collaborative-effort}
 
 A more collaborative approach is needed. IVCSD, UCSB, private property owners, and business owners should work together to identify high-traffic areas and place trash cans where people actually gather, and address the significant littering problem. Whether this effort be done by IVCSD, UCSB, or the County, it would greatly improve the overall quality of the streets of Isla Vista to have one large organization on task with such widespread effects on the majority of UCSB students, rather than letting responsibility be split half to MarBorg Industries and half to organizations and individual contracts which are constantly being changed and overturned. In New York City, similar to MarBorg Industries, the New York City Department of Sanitation handles 25% of waste from residents and institutions, with the rest being privately managed [24]. This system has proved extremely effective, with rat sightings declining 21% after implementation of management by the New York City Department of Sanitation, and over 70% of trash required to be in sealed containers, with the remaining 30% an active work in progress, with school districts and neighborhoods being the main focuses of full containerization [25].
 
@@ -238,7 +238,7 @@ We recommend implementing the strategy on a small scale initially [13]. IVCSD co
 
 <div className="section-header">
 
-## 5. Next Steps for us{#Next Steps for us}
+## 5. Next Steps for a Cleaner Isla Vista {#conclusion}
 
 </div>
 
