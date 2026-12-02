@@ -86,7 +86,15 @@ These changes aim to relieve the issue of unmanaged waste and lack of waste mana
 
 Further, the issue in Isla Vista cannot be simplified down to just a shortage of trash receptacles. The uneven distribution and the spread of trash throughout the neighborhood also greatly contribute to the difficulty with trash collection and management in Isla Vista [12]. Along Pardall Road and Del Playa, public trash cans do not regularly appear from one distance to the next [13]. For example, they are absent at the western end of Del Playa. When the nearest trash can is more than a five-minute walk away, it can easily cause littering problems [12].
 
-Areas such as the oceanside of Del Playa, bus stops along El Colegio, and access points for the beaches are where most of the waste is generated and where disposal options are most lacking [11], [13].
+Areas such as the oceanside of Del Playa, bus stops along El Colegio, and access points for the beaches are where most of the waste is generated and where disposal options are most lacking [11], [13]. As Map 1 shows, public trash cans are clustered in central Isla Vista, while the surrounding residential streets have very few.
+
+<figure className="paper-figure">
+
+![Map of Isla Vista showing public trash can locations, clustered in central Isla Vista with very few in the surrounding residential streets.](/img/white%20paper%20trash%20can%20map.jpg)
+
+<figcaption><strong>Map 1.</strong> Locations of public trash cans in Isla Vista. Source: Author's mapping, December 2026.</figcaption>
+
+</figure>
 
 The uneven placement of trash cans is created by the flawed system described above wherein trash is managed by individual contracts which are constantly being overturned. Since the public trash cans are managed by the IVCSD while residential waste is handled under separate contracts, no single entity seems to be responsible for Isla Vista as a whole [11].
 
