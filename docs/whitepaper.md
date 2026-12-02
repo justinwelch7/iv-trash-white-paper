@@ -214,7 +214,7 @@ Thirdly, we should improve the waste policy during moving. The trash policy was 
 
 Finally, the result can be measured with data local agencies have already collected, such as post-event cleanup weights and MarBorg's move-out totals. Comparing these data would show whether the solution is working.
 
-### 4.4 - One Agency for Every Kind of Trash {#collaborative-effort}
+### 4.4 - Coordinated Management and Better-Placed Bins {#collaborative-effort}
 
 A more collaborative approach is needed. IVCSD, UCSB, private property owners, and business owners should work together to identify high-traffic areas and place trash cans where people actually gather, and address the significant littering problem. Whether this effort be done by IVCSD, UCSB, or the County, it would greatly improve the overall quality of the streets of Isla Vista to have one large organization on task with such widespread effects on the majority of UCSB students, rather than letting responsibility be split half to MarBorg Industries and half to organizations and individual contracts which are constantly being changed and overturned. In New York City, similar to MarBorg Industries, the New York City Department of Sanitation handles 25% of waste from residents and institutions, with the rest being privately managed [24]. This system has proved extremely effective, with rat sightings declining 21% after implementation of management by the New York City Department of Sanitation, and over 70% of trash required to be in sealed containers, with the remaining 30% an active work in progress, with school districts and neighborhoods being the main focuses of full containerization [25].
 
