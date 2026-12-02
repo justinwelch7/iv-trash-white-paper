@@ -247,6 +247,11 @@ To combat improperly disposed waste, we propose the organization of community cl
 
 We believe that if these solutions are effectively implemented, Isla Vista can overcome its issues, becoming a cleaner, prettier place for future generations of students.
 
+### Division of Work:
+
+Grace Park and Erica Lyu are in charge of “Management and Location of Trash Receptacles” in the problem section and “A collaborative effort,” of the solution section. Chenwei Zhang is in charge of “Peak period waste” of the problem section, the survey section, and “preparing for peak-period waste” of the solution section. Justin Welch is in charge of the Introduction and Conclusion sections, as well as the design and implementation of the final web version. David Bazan is in charge of Methods of Disposal in the solutions section.
+
+
 ---
 
 ### References {#references}
