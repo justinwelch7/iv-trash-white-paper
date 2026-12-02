@@ -118,7 +118,7 @@ Most respondents agree that trash in IV is a real community issue: 59% rate the 
 
 <figure className="paper-figure paper-figure--pie">
 
-![Pie chart of how sufficient respondents find public trash bins in IV: somewhat insufficient 22, moderate 10, very insufficient 8, somewhat sufficient 4.](/img/figures/fig2-public-bins.png)
+![Bar chart of how sufficient respondents find public trash bins in IV: very insufficient 8, somewhat insufficient 22, moderate 10, somewhat sufficient 4.](/img/white%20paper%20figure%202.png)
 
 <figcaption><strong>Figure 2.</strong> How sufficient respondents find the public trash bins in IV.</figcaption>
 
@@ -126,7 +126,7 @@ Most respondents agree that trash in IV is a real community issue: 59% rate the 
 
 <figure className="paper-figure paper-figure--pie">
 
-![Pie chart of how often respondents find no space left in a trash can: sometimes 28, often 12, never 2, always 2.](/img/figures/fig3-full-bins.png)
+![Bar chart of how often respondents find no space left in a trash can: never 2, sometimes 28, often 12, always 2.](/img/white%20paper%20figure%203.png)
 
 <figcaption><strong>Figure 3.</strong> How often respondents find no space left in a trash can.</figcaption>
 
@@ -156,8 +156,6 @@ Littering is strongly related to IV's social life. 86% of respondents see the mo
 
 </figure>
 
-</div>
-
 <figure className="paper-figure">
 
 ![Bar chart of the types of trash respondents notice most: bottles and cans 34, plastic bags 24, paper and napkins 24, food boxes 20, other 4.](/img/figures/fig6-trash-types.png)
@@ -166,9 +164,12 @@ Littering is strongly related to IV's social life. 86% of respondents see the mo
 
 </figure>
 
+</div>
+
 <div className="section-header">
 
-## 4. Four Steps towards a cleaner Islat Vista {#solutions}
+
+## 4. Four Steps Towards a Cleaner Isla Vista {#solutions}
 
 </div>
 
