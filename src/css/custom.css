@@ -303,3 +303,12 @@
     float: none; width: 100%; margin: 2rem auto;
   }
 }
+
+
+/* Larger landscape photos beside the text */
+@media (min-width: 701px) {
+  .paper-figure--large {
+    width: 45%;
+    max-width: 560px;
+  }
+}
