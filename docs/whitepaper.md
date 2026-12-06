@@ -63,15 +63,39 @@ Isla Vista's waste system is built on the ordinary week. In normal weeks, reside
 
 Move-out season, which is the period when students at UCSB move out in June at the end of the academic year, is the largest waste peak of the year. According to the Isla Vista Community Services District (IVCSD), in 2019's moving season there were 1.2 million pounds of trash collected in IV Street; in 2020, the number was 702,000 pounds [2]. In 2025, in the report of MarBorg, which is the trash collection company in IV, reported that bulky items (regular trash not included) reached 406 tons during the moving season [3]. In this period, the daily system is unable to deal with it properly; even though MarBorg already has a service to clean up that large stuff, they cannot deal with small-sized trash in the street [4]. To fill this gap, in 2023 IVCSD brought in the cleanup company Earthcomb, which removed 37,000 pounds of street litter over one month during the moving-out season [5].
 
+<figure className="paper-figure">
+
+![Tables, a glass stand and boxes left on the sidewalk next to a full dumpster and a recycling cart.](/img/move-out-furniture.png)
+
+<figcaption>Bulky furniture left on a Del Playa sidewalk during move-out. Photo: Rebecca Caraway / Noozhawk.</figcaption>
+
+</figure>
+
 #### Party Weekends
 
 Large party weekends are one of the most damaging events to the trash system: short time, high strength, and concentrated in just a few streets. On many weekends, students at UCSB are having parties in certain streets and creating mass littering because there are not enough trash cans. From our survey, 86% of respondents said they see the most littering during parties and 77% at night (Figure 4). This situation gets even worse in some large-scale parties, such as Halloween and Deltopia. In one past year, a volunteer team cleaned up about 8,000 pounds of trash in a few days after the Halloween party, and because it is not an official party, no extra trash cans were deployed, so even MarBorg runs extra shifts for it; the situation is still not going well [6]. Deltopia is one of the famous events of UCSB, one year there are about 20–25 thousands people attending the party, in 2024, volunteers collect more than 800 pounds of trash in a single day [7].
+
+<figure className="paper-figure">
+
+![Litter grabbers holding up a plastic jug and a crushed green cocktail bottle above buckets of collected trash.](/img/bottles-pickup.jpg)
+
+<figcaption>Trash left behind after Deltopia 2024, which drew 10,000 more people than the year before [7].</figcaption>
+
+</figure>
 
 Because the party-related community problem is very serious problem, the community also pushed new restrictions and policies and tried to stop them. During Halloween, a festival noise ordinance runs from October 26 to November 4 and prohibits parties with amplified music and more than 250 attendees [8]. However, these restrictions didn't solve the problem completely. To avoid the restriction, students will celebrate those events a week earlier or even longer. In 2025, the sheriff's office reported that students were having parties a week before Halloween. On the exact Halloween weekend, there is only one arrest and 11 tickets, whereas during the earlier weekends there are 80 tickets and 17 arrests [9]. A local business owner said that some students started celebrations 2 weeks ago [8]. So simply publishing restrictions won't fully solve the problem; instead, change the peak schedule unexpectedly.
 
 ### 2.3 - Too Few Bins, in the Wrong Places {#receptacles}
 
 If you have ever walked the streets of Del Playa, or walked around Isla Vista, you might have noticed that trash cans have no uniform placement, and public trash cans can be difficult to find the further away you get from central Isla Vista. Trash cans can also often be seen overflowing from public and residential bins. These issues may be attributed to the fact that trash collection in Isla Vista is not a collaborative effort and is managed by countless different individual contracts. UCSB previously only offered one year of guaranteed housing up until Fall 2026, when it expanded the guarantee to two years of university-owned housing for incoming students [10]. Due to this scramble for housing after the first year, and now two years, there is an incredibly dense population of college students in Isla Vista, and the school itself does not have anything to do with trash management or housing for its students. Public trash receptacles are managed by the Isla Vista Community Services District and collected by MarBorg Industries, and residential and commercial bins are individually managed according to Santa Barbara County Waste Collection Ordinances.
+
+<figure className="paper-figure paper-figure--float-right">
+
+![A row of blue and gray residential trash carts lined up on a sidewalk in Isla Vista.](/img/residential-bins.png)
+
+<figcaption>A large collection of trash and recycling bins outside two four-bedroom residential properties. Photo by the authors.</figcaption>
+
+</figure>
 
 For residential bins, the spacing of bins depends on the number of bedrooms and the square footage of the property, rather than being a collaboration between all of Isla Vista. The Ordinance passed on February 24, 2026 states that:
 
@@ -187,6 +211,14 @@ Littering is strongly related to IV's social life. 86% of respondents see the mo
 
 It is very common to see overflowing trash as you walk by IV. This is due to small trash cans and their limited size combined with the fact that there are a large number of students living in a relatively small area. Even with this common issue, there are ways to mitigate this problem. One method worth exploring is crushing cans. Cans are one of the things that make up a lot of space in a house's bin. Especially after a weekend of partying or big gatherings, cans are one of the most common items that take up space. By simply crushing cans before putting them inside the trash bins, we would be able to fit more items in the bins and not have anything overflow. As Aydin et al. (2025) revealed in their study that by crushing or even shredding aluminum cans can reduce their volume by 40–50% [14]. If more people were to crush and possibly even shred their aluminum cans, so much more space can be created and can eventually lead to less overflowing. Not only would this be good for the environment, but it would also mean that less people get charged for overflowing their bins.
 
+<figure className="paper-figure">
+
+![Bags of trash piled on the sidewalk beside an overflowing dumpster and blue trash carts.](/img/overflowing-dumpster.png)
+
+<figcaption>Overflowing trash in Isla Vista. Photo by the authors.</figcaption>
+
+</figure>
+
 #### Flattening Boxes
 
 Cardboard boxes are another item that if not properly disposed may cause bins to overflow. This is especially common during move-in season. When students move into their houses in Isla Vista, they usually have to buy a lot of appliances, furniture, and accessories that come in boxes. These boxes stack up very fast when you consider that there are several students in each house, with each student ordering items such as beds, air fryers, and desks. The Isla Vista Community Services District (IVCSD) actually advises people to break down cardboard boxes in order to make room for other recyclables [15]. The problem is that there are people who don't follow these instructions and just throw away the boxes without flattening them first. The worst part is that the city won't pick up boxes if they are not left inside the bins, which leads to boxes being left on the ground.
@@ -214,6 +246,14 @@ Another particular issue we have here at IV is during move-in week. During this 
 
 In this part, we will focus on a particular characteristic of waste peaks: they are predictable. Based on that, we have three solutions to prevent uncontrolled waste before it happens, which are: pop-up waste stations on party weekends, deploying based on real busy peaks rather than fixed dates, and added capacity before move-out seasons.
 
+<figure className="paper-figure paper-figure--float-left">
+
+![Cardboard, cans and streamers scattered across a residential parking lot beside two blue trash carts.](/img/party-litter.png)
+
+<figcaption>Litter spilled around residential bins in Isla Vista. Photo by the authors.</figcaption>
+
+</figure>
+
 First, before party hours during weekends, IVCSD could set up remote trash cans or trash carts along Del Playa Drive and Sabado Tarde Road, and collect them on Sunday morning. This aims to solve the core problem of peak waste: during crowded events, people have no way to throw trash. This solution has been tested during the Soltopia festival; although the situation is not exactly the same, the result is of reference value. In 2026, IVCSD set up trash receptacles in the event area. The cleanup collected 372 pounds of trash, which is much better than 2025 (792 pounds) [17]. Because the noise ordinance also reduced crowds that weekend, the drop cannot be credited to trash cans alone, but it shows that the approach is promising. Staffed stations have also worked at other universities' largest crowd events. Football tailgates, like IV parties, produce large amounts of bottles and cans. At Purdue University, student volunteers hand out recycling bags at the entrances to tailgate areas, and the program reached a 31.2% diversion rate in 2013 [18]. Moreover, by setting these up, the community can keep staffing costs low. Volunteers and student organizations can shift their effort from picking up trash by hand afterward to setting up and staffing the stations before and during parties, which will be much more efficient and enjoyable.
 
 Secondly, waste stations should match the schedule of crowds instead of following a fixed timeline. As we discussed in the previous part, many students tend to schedule parties before the usual date, such as a Halloween party. With this particular condition, resources planned around the official date would miss the real peak. We suggest that IVCSD coordinate with Isla Vista Foot Patrol and student volunteers to detect peak signals sooner and adjust the schedule accordingly, which is feasible since almost all large parties publish related information on social media. Sensor technology can make this easier. "Smart" bins measure how full they are and alert people when they need emptying. After UC Riverside installed such bins, it needed 54 fewer service trips per week [19]. A small area of test of these bins in IV would show IVCSD when and where bins fill up, giving it the data to decide which weekends need pop-up stations.
@@ -229,6 +269,14 @@ A more collaborative approach is needed. IVCSD, UCSB, private property owners, a
 **Why then, does Isla Vista, with the breadth of one square mile, have such a big trash problem, with more trash scattered on the street weekly, and piles of garbage outside residences?**
 
 While MarBorg Industries is the sole organization handling trash collection in Isla Vista, Isla Vista tenants are responsible for trash in the streets and the Isla Vista Beautiful (IVB) program manages trash pickup, weed removal, graffiti abatement, and streetlight additions and repairs [26]. A big difference between MarBorg Industries and the New York City Department of Sanitation is that the Department of Sanitation also manages all litter, debris, and abandoned vehicles and structures [24]. This overarching responsibility of the New York City Department of Sanitation allows for the more effective management on a much larger scale in New York City. In Isla Vista, since trash bin collection is managed by MarBorg Industries, while trash in the streets is the responsibility of tenants and the Isla Vista Beautiful (IVB) program, a new problem is created, where the issues of trash management and litter, graffiti, and street maintenance become separate issues. Litter cannot be addressed properly without also looking at the root of the problem, methods of trash collection and disposal, and trash bin location. Picking up litter weekly or even daily only addresses the tip of the iceberg that is inefficient trash management in Isla Vista.
+
+<figure className="paper-figure paper-figure--float-right">
+
+![A worker in an Isla Vista Community Services District vest carrying a bucket of litter collected from the street.](/img/ivcsd-cleanup.png)
+
+<figcaption>An Isla Vista Beautiful (IVB) employee collects street trash ahead of predicted heavy rains, which could wash the debris into storm drains and eventually the ocean. Photo by the authors.</figcaption>
+
+</figure>
 
 Isla Vista is an unincorporated area governed by Santa Barbara County, which is why so many issues, like housing and trash management, are issues for which UCSB is completely uninvolved [11]. A change in management to UCSB itself or MarBorg Industries taking responsibility of street trash created by ineffective trash collection/storage would require renegotiation of current trash collection and processing contracts, UCSB upscaling of resources for trash collection, compliance with students for funds needed for trash collection, and county code and ordinance revisions. These changes would take a long period of time to organize and complete, but would significantly improve the quality of living in Isla Vista long term. The streamlining of a large portion of litter and street trash, residential trash, trash from special-use buildings, and trash produced by a large number of institutions into collection by one service allows for common expectations of trash management, much better organization of time, location, and methods of trash collection, and issues with collection or litter to be addressed more effectively.
 
