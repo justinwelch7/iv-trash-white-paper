@@ -276,3 +276,30 @@
 .figure-row figcaption {
   text-align: center;
 }
+
+/* Portrait photos float beside the text */
+.paper-figure--float-right,
+.paper-figure--float-left {
+  width: 36%;
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+}
+.paper-figure--float-right { float: right; margin-left: 1.5rem; }
+.paper-figure--float-left  { float: left;  margin-right: 1.5rem; }
+.paper-figure--float-right img, .paper-figure--float-left img,
+.paper-figure--float-right figcaption, .paper-figure--float-left figcaption {
+  max-width: 100%;
+}
+
+/* Headings and regular figures never sit beside a floated photo */
+.markdown h2, .markdown h3, .markdown h4,
+.section-header, .paper-figure:not([class*="float"]) {
+  clear: both;
+}
+
+/* Phones: stack photos above the text instead */
+@media (max-width: 700px) {
+  .paper-figure--float-right, .paper-figure--float-left {
+    float: none; width: 100%; margin: 2rem auto;
+  }
+}
