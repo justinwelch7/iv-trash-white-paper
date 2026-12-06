@@ -61,9 +61,7 @@ Isla Vista's waste system is built on the ordinary week. In normal weeks, reside
 
 #### Move-Out Season
 
-Move-out season, which is the period when students at UCSB move out in June at the end of the academic year, is the largest waste peak of the year. According to the Isla Vista Community Services District (IVCSD), in 2019's moving season there were 1.2 million pounds of trash collected in IV Street; in 2020, the number was 702,000 pounds [2]. In 2025, in the report of MarBorg, which is the trash collection company in IV, reported that bulky items (regular trash not included) reached 406 tons during the moving season [3]. In this period, the daily system is unable to deal with it properly; even though MarBorg already has a service to clean up that large stuff, they cannot deal with small-sized trash in the street [4]. To fill this gap, in 2023 IVCSD brought in the cleanup company Earthcomb, which removed 37,000 pounds of street litter over one month during the moving-out season [5].
-
-<figure className="paper-figure">
+<figure className="paper-figure paper-figure--float-left paper-figure--large">
 
 ![Tables, a glass stand and boxes left on the sidewalk next to a full dumpster and a recycling cart.](/img/move-out-furniture.png)
 
@@ -71,17 +69,23 @@ Move-out season, which is the period when students at UCSB move out in June at t
 
 </figure>
 
+Move-out season, which is the period when students at UCSB move out in June at the end of the academic year, is the largest waste peak of the year. According to the Isla Vista Community Services District (IVCSD), in 2019's moving season there were 1.2 million pounds of trash collected in IV Street; in 2020, the number was 702,000 pounds [2]. In 2025, in the report of MarBorg, which is the trash collection company in IV, reported that bulky items (regular trash not included) reached 406 tons during the moving season [3]. In this period, the daily system is unable to deal with it properly; even though MarBorg already has a service to clean up that large stuff, they cannot deal with small-sized trash in the street [4]. To fill this gap, in 2023 IVCSD brought in the cleanup company Earthcomb, which removed 37,000 pounds of street litter over one month during the moving-out season [5].
+
+
+
 #### Party Weekends
 
-Large party weekends are one of the most damaging events to the trash system: short time, high strength, and concentrated in just a few streets. On many weekends, students at UCSB are having parties in certain streets and creating mass littering because there are not enough trash cans. From our survey, 86% of respondents said they see the most littering during parties and 77% at night (Figure 4). This situation gets even worse in some large-scale parties, such as Halloween and Deltopia. In one past year, a volunteer team cleaned up about 8,000 pounds of trash in a few days after the Halloween party, and because it is not an official party, no extra trash cans were deployed, so even MarBorg runs extra shifts for it; the situation is still not going well [6]. Deltopia is one of the famous events of UCSB, one year there are about 20–25 thousands people attending the party, in 2024, volunteers collect more than 800 pounds of trash in a single day [7].
-
-<figure className="paper-figure">
+<figure className="paper-figure paper-figure--float-left paper-figure--large">
 
 ![Litter grabbers holding up a plastic jug and a crushed green cocktail bottle above buckets of collected trash.](/img/bottles-pickup.jpg)
 
 <figcaption>Trash left behind after Deltopia 2024, which drew 10,000 more people than the year before [7].</figcaption>
 
 </figure>
+
+Large party weekends are one of the most damaging events to the trash system: short time, high strength, and concentrated in just a few streets. On many weekends, students at UCSB are having parties in certain streets and creating mass littering because there are not enough trash cans. From our survey, 86% of respondents said they see the most littering during parties and 77% at night (Figure 4). This situation gets even worse in some large-scale parties, such as Halloween and Deltopia. In one past year, a volunteer team cleaned up about 8,000 pounds of trash in a few days after the Halloween party, and because it is not an official party, no extra trash cans were deployed, so even MarBorg runs extra shifts for it; the situation is still not going well [6]. Deltopia is one of the famous events of UCSB, one year there are about 20–25 thousands people attending the party, in 2024, volunteers collect more than 800 pounds of trash in a single day [7].
+
+
 
 Because the party-related community problem is very serious problem, the community also pushed new restrictions and policies and tried to stop them. During Halloween, a festival noise ordinance runs from October 26 to November 4 and prohibits parties with amplified music and more than 250 attendees [8]. However, these restrictions didn't solve the problem completely. To avoid the restriction, students will celebrate those events a week earlier or even longer. In 2025, the sheriff's office reported that students were having parties a week before Halloween. On the exact Halloween weekend, there is only one arrest and 11 tickets, whereas during the earlier weekends there are 80 tickets and 17 arrests [9]. A local business owner said that some students started celebrations 2 weeks ago [8]. So simply publishing restrictions won't fully solve the problem; instead, change the peak schedule unexpectedly.
 
