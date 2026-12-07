@@ -61,7 +61,7 @@ Isla Vista's waste system is built on the ordinary week. In normal weeks, reside
 
 #### Move-Out Season
 
-<figure className="paper-figure paper-figure--float-left paper-figure--large">
+<figure className="paper-figure paper-figure--float-right paper-figure--large">
 
 ![Tables, a glass stand and boxes left on the sidewalk next to a full dumpster and a recycling cart.](/img/move-out-furniture.png)
 
@@ -75,7 +75,7 @@ Move-out season, which is the period when students at UCSB move out in June at t
 
 #### Party Weekends
 
-<figure className="paper-figure paper-figure--float-left paper-figure--large">
+<figure className="paper-figure paper-figure--float-right paper-figure--large">
 
 ![Litter grabbers holding up a plastic jug and a crushed green cocktail bottle above buckets of collected trash.](/img/bottles-pickup.jpg)
 
@@ -250,7 +250,7 @@ Another particular issue we have here at IV is during move-in week. During this 
 
 In this part, we will focus on a particular characteristic of waste peaks: they are predictable. Based on that, we have three solutions to prevent uncontrolled waste before it happens, which are: pop-up waste stations on party weekends, deploying based on real busy peaks rather than fixed dates, and added capacity before move-out seasons.
 
-<figure className="paper-figure paper-figure--float-left">
+<figure className="paper-figure paper-figure--float-right">
 
 ![Cardboard, cans and streamers scattered across a residential parking lot beside two blue trash carts.](/img/party-litter.png)
 
