@@ -28,7 +28,7 @@ const sidebars = {
     },
         {type: 'link', label: '1. Isla Vista: A Community Struggling with Trash', href: `${PAPER}#introduction`},
     {type: 'link', label: '2. Why Trash Overflows in Isla Vista', href: `${PAPER}#problem`},
-    {type: 'link', label: '2.1 - Three Problems Behind the Litter', href: `${PAPER}#problem-overview`, className: 'sidebar-contents-sub'},
+    {type: 'link', label: '2.1 - Problems Behind the Litter', href: `${PAPER}#problem-overview`, className: 'sidebar-contents-sub'},
     {type: 'link', label: '2.2 - When Waste Spikes: Move-Out and Party Weekends', href: `${PAPER}#peak`, className: 'sidebar-contents-sub'},
     {type: 'link', label: '2.3 - Too Few Bins, in the Wrong Places', href: `${PAPER}#receptacles`, className: 'sidebar-contents-sub'},
     {type: 'link', label: '3. The View from Isla Vista Residents', href: `${PAPER}#survey`},

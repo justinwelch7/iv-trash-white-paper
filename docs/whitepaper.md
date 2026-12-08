@@ -48,7 +48,7 @@ In addition to a dense population, Isla Vista also has an extremely high residen
 
 </div>
 
-### 2.1 - Three Problems Behind the Litter {#problem-overview}
+### 2.1 - Problems Behind the Litter {#problem-overview}
 
 Given the challenges brought about by the intrinsic characteristics of Isla Vista as a town, it is imperative that extra care is taken towards the issue of waste management. Since it is not feasible to change Isla Vista's geography or demographics, the goal of this white paper is to identify fixable issues, and to provide achievable solutions. We have identified three specific problems facing Isla Vista, which are as follows:
 
